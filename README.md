@@ -36,7 +36,7 @@ Both phases will be developed within the same repository.
 
 - [x] The project contains an `index.html` file.
 - [ ] All required content sections are included.
-- [ ] Navigation links correctly lead to their corresponding sections.
+- [x] Navigation links correctly lead to their corresponding sections.
 - [ ] The HTML uses a semantically correct document structure.
 - [x] The document includes a meaningful title and relevant meta tags.
 - [ ] The document follows a logical heading hierarchy.
