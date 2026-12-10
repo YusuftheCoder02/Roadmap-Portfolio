@@ -39,24 +39,25 @@
 
   TODO 03 | Home Section
   ----------------------------------------------------------------
-TODO [ ] Add primary heading
-TODO [ ] Add professional introduction
-TODO [ ] Add brief personal description
+*  [X] Add primary heading
+*  [X] Add professional introduction
+*  [X] Add brief personal description
 
   TODO 04 | Projects Section
   ----------------------------------------------------------------
-TODO [ ] Add section heading
-TODO [ ] List projects
-TODO [ ] Add project descriptions
-TODO [ ] Add relevant project links
-?    [ ] Verify project links
+*  [X] Add section heading
+*  [X] List projects
+// [ ] Add project descriptions
+// [ ] Add relevant project links
+//   [ ] Verify project links
+NOTE: Project descriptions and links are excluded from Part 1 as per project constraints.
 
   TODO 05 | Experience & Education
   ----------------------------------------------------------------
-TODO [ ] Add work experience
-TODO [ ] Add open-source experience
-TODO [ ] Add educational background
-TODO [ ] Add relevant coursework
+*  [X] Add work experience
+*  [X] Add open-source experience
+*  [X] Add educational background
+*  [X] Add relevant coursework
 
   TODO 06 | Articles Section
   ----------------------------------------------------------------
@@ -113,39 +114,79 @@ TODO [ ] Begin CSS implementation after completing Part 1
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A basic HTML website for a personal portfolio.">
-    <title>Basic HTML Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A basic HTML website for a personal portfolio.">
+  <title>Basic HTML Website</title>
 </head>
+
 <body>
-    <header>
-        <h1>Yusuf Utkan</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#articles">Articles</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="home">
-            Home
-        </section>
+  <header>
+    <h1>Yusuf Utkan</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <h2>Frontend Developer</h2>
+      <p>html only with proper layout, no styling</p>
+    </section>
 
-        <section id="projects">
-            Projects
-        </section>
+    <section id="projects"> <!--Grid layout-->
+      <div class="projects-list">
+        <ul>
+          <li>HTML Only Portfolio</li>
+          <li>Calculator</li>
+          <li>Quiz App</li>
+          <li>Countdown Timer</li>
+          <li>Product Upcoming page</li>
+        </ul>
+      </div>
+      <div class="experience-section">
+        <div class="work-experience">
+          <span>roadmap.sh</span>
+          <p>Solved all the frontend projects</p>
+          <a  href="https://roadmap.sh/frontend" target="_blank">Visit my Profile</a>
+        </div> <!--Work Experience-->
+        <div class="openSource-work">
+          <span>OpenSource Work</span>
+          <p>Contributed to 50 open-source <br> projects. Made my own projects with <br> 200 GitHub Stars.</p>
+          <a href="https://github.com/YusuftheCoder02" target="_blank">Visit my GitHub Profile</a>
+        </div> <!--Open Source Work-->
+      </div> <!--Experience Section-->
+        <div class="education-section">
+          <span>Education</span>
+          <p>Graduated with 3.76 out of 4  <br> CGPA. Won Acme Hackathon. <br> Organized 30 sessions.</p>
+          <br>
+          <p>Courses I took:</p>
+          <ul>
+            <li>Object Oriented Programming</li>
+            <li>Data Structures and Algorithms</li>
+            <li>Web Engineering</li>
+            <li>Artificial Intelligence</li>
+            <li>Human Computer Interactions</li>
+            <li>Computer Graphics</li>
+            <li>Database Management Systems</li>
+            <li>Discreet Mathematics</li>
+          </ul>
+        </div> <!--Education Section-->
+    </section>
 
-        <section id="articles">
-            Articles
-        </section>
+    <section id="articles">
+      Articles
+    </section>
 
-        <section id="contact">
-            Contact
-        </section>
+    <section id="contact">
+      Contact
+    </section>
 </body>
+
 </html>
