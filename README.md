@@ -49,6 +49,9 @@ Both phases will be developed within the same repository.
 
 ```text
 basic-html-website/
+├── assets/
+│   ├── LICENSE.md
+│   └── Virgil.woff2
 ├── index.html
 └── README.md
 ```
