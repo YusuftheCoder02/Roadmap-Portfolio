@@ -69,18 +69,28 @@ The website should include:
 - Accessible form labels
 - Alternative text for images, if applicable
 
-## AI Notes
+## AI Usage and Transparency
 
-AI may be used for:
+This project follows a human-in-the-loop development workflow.
 
-- Brainstorming
-- Project planning
-- Explaining technical concepts
-- Reviewing code
-- Identifying errors
-- Providing feedback and improvement suggestions
+AI may assist with:
 
-The implementation should be written independently to reinforce practical development skills.
+- Brainstorming and project planning
+- Technical explanations
+- Code reviews and bug detection
+- Feedback and improvement suggestions
+- Repository maintenance and Git operations
+
+Independent implementation is preferred to reinforce
+practical development skills.
+
+AI-generated implementations require explicit developer
+authorization and are disclosed using the `vibe` commit scope.
+
+Example: `feat(vibe): add teacher reviews section`
+
+The developer retains final authority over implementation,
+architecture, and design decisions.
 
 ## Scope Limitations
 
