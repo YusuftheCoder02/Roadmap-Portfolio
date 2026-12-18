@@ -1,23 +1,50 @@
-# Basic HTML Website
+# Personal Portfolio Website
 
-A single-page, HTML-only website built as an adapted version of the [roadmap.sh Basic HTML Website project](https://roadmap.sh/projects/basic-html-website).
+> **Content note:** Most of the portfolio content in `index.html` is adapted from the roadmap.sh project template and is included for demonstration. The information presented may not be accurate or representative of the developer.
 
-This project serves as **Part 1 of the Personal Portfolio Website project**, focusing on semantic HTML, content organization, accessibility, and document structure rather than visual design.
+A single-page personal portfolio website developed through two consecutive
+[roadmap.sh](https://roadmap.sh/) frontend projects.
 
-The original multi-page architecture has been intentionally replaced with a single-page architecture due to the limited amount of content.
+The project focuses on progressive development, beginning with semantic HTML
+and document structure before introducing CSS, visual design, and responsive
+layouts.
 
-CSS and JavaScript will not be added at this stage.
+The original multi-page architecture has been intentionally replaced with
+a single-page architecture due to the limited amount of content.
+
+Both phases are developed within the same repository to preserve development
+history and demonstrate the progression from an HTML-only website to a
+responsive personal portfolio.
 
 ## Project Phases
 
-| Phase | Project | Focus |
+| Phase | Project | Focus | Status |
+|---|---|---|---|
+| Part 1 | Basic HTML Website | HTML structure and semantics | Completed |
+| Part 2 | Personal Portfolio Website | CSS, styling, and responsive design | In Progress |
+
+- **Part 1 completion date:** December 18, 2026.
+- **Part 2 completion date:** Pending.
+
+## Technologies
+
+| Technology | Purpose | Status |
 |---|---|---|
-| Part 1 | Basic HTML Website | HTML structure and semantics |
-| Part 2 | Personal Portfolio Website | CSS, styling, and responsive design |
+| HTML5 | Document structure and content | Implemented |
+| CSS3 | Visual design and responsive layouts | Planned |
+| Git | Version control | In Use |
+| GitHub | Repository hosting and pull requests | In Use |
 
-Both phases will be developed within the same repository.
+## Part 1: Basic HTML Website
 
-## Key Requirements
+### Objective
+
+Establish a complete and semantically structured HTML document without
+introducing CSS, JavaScript, or backend functionality.
+
+The completed HTML implementation serves as the foundation for Part 2.
+
+### Requirements
 
 - Create a single HTML page containing the following sections:
   - Home
@@ -28,11 +55,15 @@ Both phases will be developed within the same repository.
 - Use appropriate semantic HTML elements.
 - Add a meaningful page title and relevant SEO meta tags.
 - Maintain a logical heading hierarchy.
-- Structure the content to make future CSS styling straightforward.
+- Structure content for future CSS styling.
 - Create an accessible contact form with name, email, and message fields.
-- Use only browser-default styling.
+- Use only browser-default styling during Part 1.
 
-## Submission Checklist
+### Part 1 Submission Checklist
+
+This checklist records the requirements satisfied at the completion of
+Part 1. It represents the completed HTML-only milestone rather than the
+requirements of the current development phase.
 
 - [x] The project contains an `index.html` file.
 - [x] All required content sections are included.
@@ -41,33 +72,104 @@ Both phases will be developed within the same repository.
 - [x] The document includes a meaningful title and relevant meta tags.
 - [x] The document follows a logical heading hierarchy.
 - [x] The contact form includes appropriate labels, input types, and validation attributes.
-- [ ] The HTML passes markup validation.
+- [x] The HTML passes markup validation.
 - [x] The structure is suitable for future responsive CSS styling.
-- [x] No CSS or JavaScript is included.
+- [x] No CSS or JavaScript was included during Part 1.
+
+## Part 2: Personal Portfolio Website
+
+### Objective
+
+Transform the completed HTML-only website into a visually organized,
+accessible, and responsive personal portfolio using CSS.
+
+Part 2 extends the existing HTML implementation rather than rebuilding
+the website from scratch.
+
+### Requirements
+
+- Create and integrate an external CSS stylesheet.
+- Preserve the existing single-page architecture.
+- Maintain semantic HTML structure.
+- Implement a consistent visual design.
+- Establish suitable typography and color schemes.
+- Integrate the Virgil custom font where appropriate.
+- Organize content using CSS layout techniques.
+- Implement responsive layouts for different screen sizes.
+- Style navigation links and interactive elements.
+- Style the contact form.
+- Maintain accessibility throughout the styling process.
+- Avoid JavaScript and backend functionality during this phase.
+
+### Part 2 Submission Checklist
+
+- [ ] An external CSS stylesheet is included.
+- [ ] The stylesheet is correctly linked to the HTML document.
+- [ ] A consistent color scheme is implemented.
+- [ ] Typography is consistent and readable.
+- [ ] The Virgil custom font is correctly integrated.
+- [ ] The header and navigation are styled.
+- [ ] The Home section is styled.
+- [ ] The Projects section is styled.
+- [ ] The Experience and Education sections are styled.
+- [ ] The Articles section is styled.
+- [ ] The Contact section and form are styled.
+- [ ] The Footer is styled.
+- [ ] Appropriate CSS layout techniques are implemented.
+- [ ] The website supports mobile screen sizes.
+- [ ] The website supports tablet screen sizes.
+- [ ] The website supports desktop screen sizes.
+- [ ] Interactive elements have appropriate visual states.
+- [ ] Navigation functionality remains intact.
+- [ ] Contact form validation remains functional.
+- [ ] Semantic HTML structure is preserved.
+- [ ] Accessibility is verified.
+- [ ] HTML passes markup validation.
+- [ ] CSS passes stylesheet validation.
+- [ ] No JavaScript or backend functionality is introduced.
+- [ ] The completed website is reviewed against the project requirements.
 
 ## Project Structure
 
+Current repository structure at the beginning of Part 2:
+
 ```text
-basic-html-website/
+Roadmap-Portfolio/
 ├── assets/
 │   ├── LICENSE.md
 │   └── Virgil.woff2
 ├── index.html
+├── .gitignore
 └── README.md
 ```
 
+The repository structure may be expanded during Part 2 as new
+stylesheets and assets are introduced.
+
 ## SEO and Accessibility
 
-The website should include:
+SEO and accessibility requirements apply throughout both development phases.
 
-- Page title
-- Meta description
-- Viewport configuration
-- Character encoding
-- Document language
-- Semantic landmarks
-- Accessible form labels
-- Alternative text for images, if applicable
+The website should maintain:
+
+- A meaningful page title.
+- A relevant meta description.
+- Viewport configuration.
+- Character encoding.
+- Document language.
+- Semantic landmarks.
+- Logical heading hierarchy.
+- Accessible form labels.
+- Keyboard-accessible interactive elements.
+- Alternative text for images, if applicable.
+
+Part 2 additionally focuses on:
+
+- Readable typography.
+- Appropriate color contrast.
+- Visible keyboard focus states.
+- Responsive content presentation.
+- Accessible visual organization.
 
 ## AI Usage and Transparency
 
@@ -75,50 +177,96 @@ This project follows a human-in-the-loop development workflow.
 
 AI may assist with:
 
-- Brainstorming and project planning
-- Technical explanations
-- Code reviews and bug detection
-- Feedback and improvement suggestions
-- Repository maintenance and Git operations
+- Brainstorming and project planning.
+- Technical explanations.
+- Code reviews and bug detection.
+- Feedback and improvement suggestions.
+- Quality assurance.
+- Checklist verification.
+- Repository maintenance and Git operations.
 
-Independent implementation is preferred to reinforce
-practical development skills.
+Independent implementation is preferred to reinforce practical
+development skills.
 
-AI-generated implementations require explicit developer
-authorization and are disclosed using the `vibe` commit scope.
+AI-generated implementations require explicit developer authorization
+and are disclosed using the `vibe` commit scope.
 
-Example: `feat(vibe): add teacher reviews section`
+Examples:
+
+- `feat(vibe): add teacher reviews section`
+- `fix(vibe): resolve navigation issue`
+- `refactor(vibe): restructure layout components`
+
+AI-assisted planning, code reviews, documentation, and Git operations
+do not constitute AI-generated implementation.
 
 The developer retains final authority over implementation,
 architecture, and design decisions.
 
+## Version Control
+
+The project uses Git and GitHub to document development progress
+through focused commits, feature branches, and pull requests.
+
+Commit messages generally follow the Conventional Commits format.
+
+| Type | Purpose |
+|---|---|
+| `feat:` | New features |
+| `fix:` | Bug fixes |
+| `refactor:` | Code restructuring |
+| `docs:` | Documentation changes |
+| `chore:` | Repository maintenance |
+| `style:` | Code formatting changes |
+| `test:` | Testing changes |
+
+The custom `vibe` scope identifies explicitly authorized
+AI-generated implementations.
+
+Development history is preserved across both project phases.
+
 ## Scope Limitations
 
-The following features are outside the scope of Part 1:
+| Feature | Part 1 | Part 2 |
+|---|---|---|
+| Semantic HTML | Included | Maintained |
+| SEO metadata | Included | Maintained |
+| Contact form structure | Included | Maintained |
+| Native form validation | Included | Maintained |
+| CSS styling | Excluded | Included |
+| Responsive layouts | Excluded | Included |
+| Custom fonts | Prepared | Included |
+| CSS animations | Excluded | Optional |
+| JavaScript functionality | Excluded | Excluded |
+| Backend development | Excluded | Excluded |
+| Contact form submission processing | Excluded | Excluded |
 
-- CSS styling
-- Responsive layouts
-- Animations
-- JavaScript functionality
-- Backend development
-- Contact form submission processing
-
-Visual design and responsive layouts will be implemented in Part 2.
+Features outside the current development scope may be considered
+in future projects.
 
 ## Personalization
 
-Replace placeholder content with personal information, including:
+The project may contain demonstration content adapted from the
+roadmap.sh reference template.
 
-- Name or website title
-- Professional introduction
-- Projects and descriptions
-- Articles and summaries
-- Education and experience
-- Contact information
+Personalization may include:
+
+- Name or website title.
+- Professional introduction.
+- Projects and descriptions.
+- Articles and summaries.
+- Education and experience.
+- Contact information.
+- Social and professional profile links.
+- Personal visual design preferences.
+
+Demonstration content should not be interpreted as verified
+professional experience, qualifications, or testimonials.
 
 ## Run Locally
 
-Open `index.html` directly in a browser or serve the project folder using a local static server:
+Open `index.html` directly in a web browser or serve the project
+directory using a local static server:
 
 ```bash
 python -m http.server 8000
