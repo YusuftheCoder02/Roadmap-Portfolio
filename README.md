@@ -35,14 +35,14 @@ Both phases will be developed within the same repository.
 ## Submission Checklist
 
 - [x] The project contains an `index.html` file.
-- [ ] All required content sections are included.
+- [x] All required content sections are included.
 - [x] Navigation links correctly lead to their corresponding sections.
-- [ ] The HTML uses a semantically correct document structure.
+- [x] The HTML uses a semantically correct document structure.
 - [x] The document includes a meaningful title and relevant meta tags.
-- [ ] The document follows a logical heading hierarchy.
-- [ ] The contact form includes appropriate labels, input types, and validation attributes.
+- [x] The document follows a logical heading hierarchy.
+- [x] The contact form includes appropriate labels, input types, and validation attributes.
 - [ ] The HTML passes markup validation.
-- [ ] The structure is suitable for future responsive CSS styling.
+- [x] The structure is suitable for future responsive CSS styling.
 - [x] No CSS or JavaScript is included.
 
 ## Project Structure

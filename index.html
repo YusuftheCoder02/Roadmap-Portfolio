@@ -61,32 +61,32 @@ NOTE: Project descriptions and links are excluded from Part 1 as per project con
 
   TODO 06 | Articles Section
   ----------------------------------------------------------------
-TODO [ ] Add section heading
-TODO [ ] Create individual article elements
-TODO [ ] Add article titles and summaries
-?    [ ] Verify semantic article structure
+* [X] Add section heading
+* [X] Create individual article elements
+* [X] Add article titles and summaries
+*?   [X] Verify semantic article structure
 
   TODO 07 | Contact Section
   ----------------------------------------------------------------
-TODO [ ] Create contact form
-TODO [ ] Add name field
-TODO [ ] Add email field
-TODO [ ] Add message field
-!    [ ] Associate accessible labels with inputs
-!    [ ] Add appropriate input types and validation attributes
-TODO [ ] Add submit button
+* [X] Create contact form
+* [X] Add name field
+* [X] Add email field
+* [X] Add message field
+*!   [X] Associate accessible labels with inputs
+*!   [X] Add appropriate input types and validation attributes
+* [X] Add submit button
 ?    [ ] Test native form validation
 
   TODO 08 | Footer
   ----------------------------------------------------------------
-TODO [ ] Add copyright information
+* [X] Add copyright information
 TODO [ ] Add relevant external links
 
   TODO 09 | Quality Assurance
   ----------------------------------------------------------------
-?    [ ] Verify semantic HTML structure
-?    [ ] Verify heading hierarchy
-?    [ ] Test navigation links
+*?   [X] Verify semantic HTML structure
+*?   [X] Verify heading hierarchy
+*?   [X] Test navigation links
 ?    [ ] Check accessibility
 ?    [ ] Validate HTML using W3C Validator
 ?    [ ] Review unnecessary elements
@@ -182,13 +182,40 @@ TODO [ ] Begin CSS implementation after completing Part 1
     </section>
     
     <section id="articles">
-      Articles
+      <h2 class="virgil-font">Reviews from my Teachers</h2>
+      <div class="articles-list">
+        <article> <!-- Letting AI generate content-->
+          <h3>Mr. John Doe</h3>
+          <p>"Yusuf is a dedicated and talented frontend developer. His work on the HTML Only Portfolio project was exceptional."</p>
+        </article>
+        <article>
+          <h3>Ms. Jane Smith</h3>
+          <p>"Yusuf consistently demonstrates a strong understanding of web development principles and delivers high-quality work."</p>
+        </article>
+        <article>
+          <h3>Dr. Emily Johnson</h3>
+          <p>"Yusuf's contributions to open-source projects have been invaluable. He is a collaborative and innovative developer."</p>
+        </article>
+      </div>
     </section>
   </main>
-    
-    <section id="contact">
-      Contact
+    <footer>
+      <section id="contact">
+        <h2 class="virgil-font">Contact</h2>
+        <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <br>
+        <button type="submit">Submit</button>
+      </form>
+      <p>All rights reserved &copy; 2025</p>
     </section>
+  </footer>
   </body>
-  
   </html>
