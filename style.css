@@ -1,0 +1,166 @@
+/*
+================================================================
+  PERSONAL PORTFOLIO WEBSITE | PART 2
+  Project: roadmap.sh Personal Portfolio
+  Scope: CSS & Responsive Design
+================================================================
+
+  STATUS LEGEND
+
+  TODO [ ] : Pending implementation
+  TODO [~] : Implementation in progress
+  !    [ ] : Pending critical requirement
+  ?    [ ] : Pending verification
+  *    [X] : Completed implementation
+  *!   [X] : Completed critical requirement
+  *?   [X] : Completed verification
+  //       : Cancelled or excluded task
+
+================================================================
+  TODO 01 | Stylesheet Setup
+  ----------------------------------------------------------------
+TODO [ ] Create external stylesheet
+!    [ ] Link stylesheet to index.html
+?    [ ] Verify stylesheet integration
+TODO [ ] Establish global styling rules
+TODO [ ] Establish consistent spacing conventions
+TODO [ ] Define reusable CSS variables where appropriate
+
+  TODO 02 | Typography & Colors
+  ----------------------------------------------------------------
+TODO [ ] Integrate Virgil custom font
+TODO [ ] Configure default font family
+TODO [ ] Apply Virgil font to designated elements
+TODO [ ] Define heading sizes and weights
+TODO [ ] Define paragraph typography
+TODO [ ] Establish consistent color scheme
+?    [ ] Verify custom font loading
+?    [ ] Verify text readability
+
+  TODO 03 | Header & Navigation
+  ----------------------------------------------------------------
+TODO [ ] Style header container
+TODO [ ] Style website name
+TODO [ ] Implement navigation layout
+TODO [ ] Remove default navigation list styling
+TODO [ ] Style navigation links
+TODO [ ] Configure navigation spacing
+TODO [ ] Add hover and focus states
+
+  TODO 04 | Home Section
+  ----------------------------------------------------------------
+TODO [ ] Configure section layout
+TODO [ ] Style primary introduction heading
+TODO [ ] Style supporting description
+TODO [ ] Configure alignment and spacing
+
+  TODO 05 | Projects Section
+  ----------------------------------------------------------------
+TODO [ ] Implement projects grid layout
+TODO [ ] Style projects heading
+TODO [ ] Style projects list
+TODO [ ] Configure column spacing and alignment
+TODO [ ] Apply appropriate borders
+
+  TODO 06 | Experience & Education
+  ----------------------------------------------------------------
+TODO [ ] Style experience container
+TODO [ ] Style work experience section
+TODO [ ] Style open-source work section
+TODO [ ] Style education section
+TODO [ ] Style coursework list
+TODO [ ] Style external profile links
+TODO [ ] Maintain alignment with projects section
+
+  TODO 07 | Articles Section
+  ----------------------------------------------------------------
+TODO [ ] Style section heading
+TODO [ ] Implement review cards layout
+TODO [ ] Style individual article containers
+TODO [ ] Style teacher names
+TODO [ ] Style review text
+TODO [ ] Configure card spacing and borders
+
+  TODO 08 | Contact Section
+  ----------------------------------------------------------------
+TODO [ ] Style contact heading
+TODO [ ] Configure form layout
+TODO [ ] Style form labels
+TODO [ ] Style name input
+TODO [ ] Style email input
+TODO [ ] Style message textarea
+TODO [ ] Style submit button
+TODO [ ] Add appropriate hover and focus states
+!    [ ] Preserve native form validation
+!    [ ] Maintain form accessibility
+
+  TODO 09 | Footer
+  ----------------------------------------------------------------
+TODO [ ] Configure footer layout
+TODO [ ] Style copyright information
+TODO [ ] Configure footer spacing and alignment
+
+  TODO 10 | Responsive Design
+  ----------------------------------------------------------------
+TODO [ ] Establish responsive breakpoints
+TODO [ ] Implement mobile layout
+TODO [ ] Implement tablet layout
+TODO [ ] Implement desktop layout
+TODO [ ] Adapt navigation to smaller screens
+TODO [ ] Adapt projects grid to smaller screens
+TODO [ ] Adapt review cards to smaller screens
+TODO [ ] Adapt contact form to available width
+!    [ ] Prevent unintended horizontal overflow
+?    [ ] Test mobile layout
+?    [ ] Test tablet layout
+?    [ ] Test desktop layout
+
+  TODO 11 | Accessibility
+  ----------------------------------------------------------------
+?    [ ] Verify appropriate color contrast
+?    [ ] Verify readable font sizes
+?    [ ] Verify visible keyboard focus states
+?    [ ] Verify keyboard navigation
+?    [ ] Verify usability across screen sizes
+?    [ ] Verify usability when text is enlarged
+!    [ ] Preserve semantic HTML structure
+
+  TODO 12 | Quality Assurance
+  ----------------------------------------------------------------
+?    [ ] Verify CSS syntax
+?    [ ] Validate CSS using W3C CSS Validator
+?    [ ] Revalidate HTML using W3C HTML Validator
+?    [ ] Test navigation functionality
+?    [ ] Test native form validation
+?    [ ] Review unnecessary CSS declarations
+?    [ ] Review unused CSS selectors
+?    [ ] Review duplicate styling rules
+?    [ ] Verify consistency across sections
+?    [ ] Compare implementation with project requirements
+?    [ ] Verify submission checklist in README.md
+*!   [X] Ensure no JavaScript or backend functionality is included
+
+================================================================
+  CONSTRAINTS
+================================================================
+
+  - Single-page architecture
+  - Preserve existing semantic HTML structure
+  - External CSS styling
+  - Responsive design
+  - No JavaScript
+  - No backend functionality
+  - AI assistance limited to planning, explanation and review
+    unless implementation is explicitly authorized
+  - AI-generated implementations must use the vibe commit scope
+
+================================================================
+  NEXT PHASE | PROJECT FINALIZATION
+================================================================
+
+TODO [ ] Complete final quality assurance
+TODO [ ] Synchronize project checklists
+TODO [ ] Complete Part 2
+
+================================================================
+*/
