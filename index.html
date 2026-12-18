@@ -68,24 +68,24 @@ NOTE: Project descriptions and links are excluded from Part 1 as per project con
 
   TODO 07 | Contact Section
   ----------------------------------------------------------------
-TODO [ ] Create contact form
-TODO [ ] Add name field
-TODO [ ] Add email field
-TODO [ ] Add message field
-!    [ ] Associate accessible labels with inputs
-!    [ ] Add appropriate input types and validation attributes
-TODO [ ] Add submit button
+* [X] Create contact form
+* [X] Add name field
+* [X] Add email field
+* [X] Add message field
+*!   [X] Associate accessible labels with inputs
+*!   [X] Add appropriate input types and validation attributes
+* [X] Add submit button
 ?    [ ] Test native form validation
 
   TODO 08 | Footer
   ----------------------------------------------------------------
-TODO [ ] Add copyright information
+* [X] Add copyright information
 TODO [ ] Add relevant external links
 
   TODO 09 | Quality Assurance
   ----------------------------------------------------------------
-?    [ ] Verify semantic HTML structure
-?    [ ] Verify heading hierarchy
+*?   [X] Verify semantic HTML structure
+*?   [X] Verify heading hierarchy
 *?   [X] Test navigation links
 ?    [ ] Check accessibility
 ?    [ ] Validate HTML using W3C Validator
@@ -199,10 +199,23 @@ TODO [ ] Begin CSS implementation after completing Part 1
       </div>
     </section>
   </main>
-    
-    <section id="contact">
-      Contact
+    <footer>
+      <section id="contact">
+        <h2 class="virgil-font">Contact</h2>
+        <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+        <br>
+        <button type="submit">Submit</button>
+      </form>
+      <p>All rights reserved &copy; 2025</p>
     </section>
+  </footer>
   </body>
-  
   </html>
