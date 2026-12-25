@@ -173,7 +173,8 @@ Part 2 additionally focuses on:
 
 ## AI Usage and Transparency
 
-This project follows a human-in-the-loop development workflow.
+This project follows a competence-based, human-in-the-loop
+development workflow.
 
 AI may assist with:
 
@@ -185,11 +186,40 @@ AI may assist with:
 - Checklist verification.
 - Repository maintenance and Git operations.
 
-Independent implementation is preferred to reinforce practical
-development skills.
+Independent implementation is preferred when acquiring
+new technical competencies.
 
-AI-generated implementations require explicit developer authorization
-and are disclosed using the `vibe` commit scope.
+AI-generated implementations require explicit developer
+authorization and are categorized into two modes.
+
+### Competence-Based Automation
+
+The `/automate` mode allows AI to implement concepts
+for which the developer has demonstrated and approved
+competence through previous independent implementations.
+
+- Competencies are documented in a central competence registry.
+- Automation is restricted to approved competencies.
+- Unverified concepts remain for manual implementation.
+- AI-generated code includes disclosure comments referencing
+  the relevant competency identifiers.
+- Automated implementations use the `automate` commit scope.
+
+Examples:
+
+- `feat(automate): establish global CSS styling`
+- `fix(automate): correct flexbox alignment`
+- `refactor(automate): consolidate theme variables`
+
+### Vibe Coding
+
+The `/vibe` mode allows explicitly authorized AI-generated
+implementations beyond the developer's verified competencies.
+
+- Implementations include source-level AI disclosures.
+- Vibe-coded implementations do not automatically establish
+  developer competence.
+- Implementations use the `vibe` commit scope.
 
 Examples:
 
@@ -197,18 +227,20 @@ Examples:
 - `fix(vibe): resolve navigation issue`
 - `refactor(vibe): restructure layout components`
 
-AI-assisted planning, code reviews, documentation, and Git operations
-do not constitute AI-generated implementation.
+AI-assisted planning, code reviews, documentation, and Git
+operations do not constitute AI-generated implementation.
 
-The developer retains final authority over implementation,
-architecture, and design decisions.
+The developer retains final authority over competency
+approval, implementation, architecture, and design decisions.
 
 ## Version Control
 
-The project uses Git and GitHub to document development progress
-through focused commits, feature branches, and pull requests.
+The project uses Git and GitHub to document development
+progress through focused commits, feature branches,
+and pull requests.
 
-Commit messages generally follow the Conventional Commits format.
+Commit messages generally follow the Conventional
+Commits format.
 
 | Type | Purpose |
 |---|---|
@@ -220,8 +252,21 @@ Commit messages generally follow the Conventional Commits format.
 | `style:` | Code formatting changes |
 | `test:` | Testing changes |
 
-The custom `vibe` scope identifies explicitly authorized
-AI-generated implementations.
+### AI Implementation Scopes
+
+| Scope | Purpose |
+|---|---|
+| `automate` | AI implementation within approved competencies |
+| `vibe` | AI implementation beyond verified competencies |
+
+Manual and competence-based automated implementations
+may coexist within the same development branch.
+
+Separate branches are created according to development
+requirements, not solely because AI automation is used.
+
+Source-level disclosure comments and commit scopes
+maintain transparency regarding AI contributions.
 
 Development history is preserved across both project phases.
 
