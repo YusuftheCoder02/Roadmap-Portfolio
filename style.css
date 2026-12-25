@@ -19,12 +19,12 @@
 ================================================================
   TODO 01 | Stylesheet Setup
   ----------------------------------------------------------------
-TODO [ ] Create external stylesheet
-!    [ ] Link stylesheet to index.html
-?    [ ] Verify stylesheet integration
-TODO [ ] Establish global styling rules
-TODO [ ] Establish consistent spacing conventions
-TODO [ ] Define reusable CSS variables where appropriate
+  *    [X] Create external stylesheet
+  *!   [X] Link stylesheet to index.html
+  *?   [X] Verify stylesheet integration
+  ?    [ ] Establish global styling rules
+  *    [X] Establish consistent spacing conventions
+  *    [X] Define reusable CSS variables where appropriate
 
   TODO 02 | Typography & Colors
   ----------------------------------------------------------------
@@ -33,7 +33,7 @@ TODO [ ] Configure default font family
 TODO [ ] Apply Virgil font to designated elements
 TODO [ ] Define heading sizes and weights
 TODO [ ] Define paragraph typography
-TODO [ ] Establish consistent color scheme
+*    [X] Establish consistent color scheme
 ?    [ ] Verify custom font loading
 ?    [ ] Verify text readability
 
@@ -164,3 +164,40 @@ TODO [ ] Complete Part 2
 
 ================================================================
 */
+
+/* AI: AUTOMATE | Competency: CSS-003 */
+:root {
+  --color-background: #f7f4ee;
+  --color-surface: #ffffff;
+  --color-text: #242424;
+  --color-muted: #686868;
+  --color-accent: #5d4b8c;
+  --color-border: #d8d4cc;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+}
+
+/* AI: AUTOMATE | Competency: CSS-003 */
+*,
+*::before,
+*::after {
+  /* TODO [ ] Practise the box sizing reset and pseudo-element selectors */
+  box-sizing: border-box;
+}
+
+/* AI: AUTOMATE | Competency: CSS-003 */
+html {
+  scroll-behavior: smooth;
+}
+
+/* AI: AUTOMATE | Competency: CSS-003 */
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.6;
+}
