@@ -108,7 +108,7 @@ the website from scratch.
 - [x] A consistent color scheme is implemented.
 - [x] Typography is consistent and readable.
 - [x] The Virgil custom font is correctly integrated.
-- [ ] The header and navigation are styled.
+- [x] The header and navigation are styled.
 - [ ] The Home section is styled.
 - [ ] The Projects section is styled.
 - [ ] The Experience and Education sections are styled.
