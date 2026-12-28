@@ -22,20 +22,20 @@
   *    [X] Create external stylesheet
   *!   [X] Link stylesheet to index.html
   *?   [X] Verify stylesheet integration
-  ?    [ ] Establish global styling rules
+  *?   [X] Establish global styling rules
   *    [X] Establish consistent spacing conventions
   *    [X] Define reusable CSS variables where appropriate
 
   TODO 02 | Typography & Colors
   ----------------------------------------------------------------
-TODO [ ] Integrate Virgil custom font
-TODO [ ] Configure default font family
-TODO [ ] Apply Virgil font to designated elements
-TODO [ ] Define heading sizes and weights
-TODO [ ] Define paragraph typography
+*    [X] Integrate Virgil custom font
+*    [X] Configure default font family
+*    [X] Apply Virgil font to designated elements
+*    [X] Define heading sizes and weights
+*    [X] Define paragraph typography
 *    [X] Establish consistent color scheme
-?    [ ] Verify custom font loading
-?    [ ] Verify text readability
+*?   [X] Verify custom font loading
+*?   [X] Verify text readability
 
   TODO 03 | Header & Navigation
   ----------------------------------------------------------------
@@ -92,7 +92,7 @@ TODO [ ] Style message textarea
 TODO [ ] Style submit button
 TODO [ ] Add appropriate hover and focus states
 !    [ ] Preserve native form validation
-!    [ ] Maintain form accessibility
+*!   [X] Maintain form accessibility
 
   TODO 09 | Footer
   ----------------------------------------------------------------
@@ -123,7 +123,7 @@ TODO [ ] Adapt contact form to available width
 ?    [ ] Verify keyboard navigation
 ?    [ ] Verify usability across screen sizes
 ?    [ ] Verify usability when text is enlarged
-!    [ ] Preserve semantic HTML structure
+*!   [X] Preserve semantic HTML structure
 
   TODO 12 | Quality Assurance
   ----------------------------------------------------------------
@@ -159,7 +159,7 @@ TODO [ ] Adapt contact form to available width
 ================================================================
 
 TODO [ ] Complete final quality assurance
-TODO [ ] Synchronize project checklists
+*    [X] Synchronize project checklists
 TODO [ ] Complete Part 2
 
 ================================================================
@@ -195,9 +195,53 @@ html {
 }
 
 /* AI: AUTOMATE | Competency: CSS-003 */
+@font-face {
+  font-family: "Virgil";
+  src: url("./assets/Virgil.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* AI: AUTOMATE | Competency: CSS-003 */
 body {
   margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
   background-color: var(--color-background);
   color: var(--color-text);
   line-height: 1.6;
 }
+
+/* AI: AUTOMATE | Competency: CSS-003 */
+.virgil-font,
+h1,
+h2,
+h3 {
+  font-family: "Virgil", "Segoe UI", cursive;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+p {
+  margin-block: 0 var(--space-md);
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+

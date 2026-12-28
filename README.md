@@ -103,11 +103,11 @@ the website from scratch.
 
 ### Part 2 Submission Checklist
 
-- [ ] An external CSS stylesheet is included.
-- [ ] The stylesheet is correctly linked to the HTML document.
-- [ ] A consistent color scheme is implemented.
-- [ ] Typography is consistent and readable.
-- [ ] The Virgil custom font is correctly integrated.
+- [x] An external CSS stylesheet is included.
+- [x] The stylesheet is correctly linked to the HTML document.
+- [x] A consistent color scheme is implemented.
+- [x] Typography is consistent and readable.
+- [x] The Virgil custom font is correctly integrated.
 - [ ] The header and navigation are styled.
 - [ ] The Home section is styled.
 - [ ] The Projects section is styled.
@@ -120,13 +120,13 @@ the website from scratch.
 - [ ] The website supports tablet screen sizes.
 - [ ] The website supports desktop screen sizes.
 - [ ] Interactive elements have appropriate visual states.
-- [ ] Navigation functionality remains intact.
+- [x] Navigation functionality remains intact.
 - [ ] Contact form validation remains functional.
-- [ ] Semantic HTML structure is preserved.
+- [x] Semantic HTML structure is preserved.
 - [ ] Accessibility is verified.
 - [ ] HTML passes markup validation.
 - [ ] CSS passes stylesheet validation.
-- [ ] No JavaScript or backend functionality is introduced.
+- [x] No JavaScript or backend functionality is introduced.
 - [ ] The completed website is reviewed against the project requirements.
 
 ## Project Structure
